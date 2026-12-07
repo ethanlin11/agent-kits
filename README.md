@@ -4,6 +4,7 @@
 - openjudge
 - langchain
 - langgraph
+- FastMCP
 
 ## 一、环境部署
 ### 1. 创建虚拟环境并激活
