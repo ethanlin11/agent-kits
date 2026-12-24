@@ -4,6 +4,7 @@
 - openjudge
 - langchain
 - langgraph
+- deep agents
 - FastMCP
 
 ## 一、环境部署
@@ -30,7 +31,8 @@ EMBEDDING_MODEL_DIMS=
 EMBEDDING_API_KEY=
 EMBEDDING_BASE_URL=
 LANGSMITH_TRACING=false
-LANGSMITH_API_KEY
+LANGSMITH_API_KEY=
+TAVILY_API_KEY=
 ```
 注意：
 根据实际模型供应商要求调整demo中的`openai:auto`为`openai:模型名`
